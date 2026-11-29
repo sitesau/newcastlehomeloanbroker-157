@@ -1,0 +1,22 @@
+{
+  "wheel_id": 999,
+  "structure": "umbrella",
+  "slug": "newcastlehomeloanbroker-157",
+  "project": "mortgage-broker-newcastle-first-home-99605ccb8dd841975542723f32",
+  "parent_t1_ref": "newcastlehomeloanbroker-016",
+  "node_role": "buffer",
+  "money_target": "newcastlehomeloanbroker.com.au",
+  "primary_kw": "mortgage broker newcastle first home",
+  "intended_url": "https://sitesau.github.io/newcastlehomeloanbroker-157/",
+  "tier": "T2",
+  "writeback_nonce": "bafa29cc4f60e5e3",
+  "links": [
+    {
+      "target_url": "https://cloudsites-hub.pages.dev/sites-01/mortgage-broker-newcastle-newcastlehomeloanbroker-016/",
+      "anchor": "Mortgage Broker Newcastle: A Practical Borrower Guide",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "topical"
+    }
+  ]
+}
